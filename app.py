@@ -113,7 +113,7 @@ def load_cohort() -> pd.DataFrame:
 
 
 def _generate_demo() -> pd.DataFrame:
-    """Synthetic demo cohort — replace with real eICU data."""
+    """Synthetic demo cohort, used when MIMIC-III Demo data has not been processed."""
     np.random.seed(42)
     n = 3000
 
@@ -186,10 +186,10 @@ with st.sidebar:
     sel_age = st.selectbox("Age Group", age_opts)
 
     st.markdown("---")
-    data_source = "⚠️ Demo data" if not COHORT_PATH.exists() else "✅ eICU data"
+    data_source = "⚠️ Demo data" if not COHORT_PATH.exists() else "✅ MIMIC-III Demo data"
     st.markdown(f"<span style='font-size:0.75rem; color:{MUTED}'>{data_source}</span>", unsafe_allow_html=True)
     if not COHORT_PATH.exists():
-        st.caption("Run `python src/preprocess.py` after placing eICU CSVs in `data/raw/`.")
+        st.caption("Run `python preprocess.py` after placing the MIMIC-III Demo CSVs in `data/raw/`.")
 
 
 # ── Filter data ───────────────────────────────────────────────────────────────
