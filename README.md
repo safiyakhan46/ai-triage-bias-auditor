@@ -114,7 +114,7 @@ Python · pandas · NumPy · Plotly · Streamlit
 
 - [Hospital Readmission Risk Prediction](https://github.com/safiyakhan46/healthcare-readmission-ai)
 - [Does Retrieval Help? RAG evaluation on NIH health guidance](https://github.com/safiyakhan46/RAG_Healthcare_Guidance_Experiment)
-- [Algorithmic triage scoring to reduce alarm fatigue in post-surgical ICU settings](https://zenodo.org/records/20451749) (Zenodo, 2026)
+- [Auditing Algorithmic Bias in AI-Assisted ICU Triage Systems: A Fairness Audit Framework Using the MIMIC-III Clinical Database](https://zenodo.org/records/20451749) (Zenodo, 2026)
 
 ---
 
